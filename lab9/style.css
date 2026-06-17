@@ -1,0 +1,136 @@
+body {
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    background: #f4f7f6;
+    color: #1f2933;
+    line-height: 1.5;
+    margin: 0;
+}
+
+h1, h3 {
+    color: #0f766e;
+}
+
+/* golovna storinka */
+.home {
+    max-width: 600px;
+    margin: 0 auto;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 16px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background: #0f766e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #115e59;
+}
+
+.btn.big {
+    font-size: 18px;
+    padding: 12px 30px;
+    margin-top: 14px;
+}
+
+/* storinka gry */
+.play {
+    max-width: 760px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+.panel {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 18px;
+}
+
+/* potochna kartynka zverhu, pole pid neiu */
+.stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+/* blok potochnoi kartynky */
+.picker {
+    text-align: center;
+}
+
+.picker h3 {
+    margin: 0 0 8px;
+}
+
+.active {
+    width: 130px;
+    height: 130px;
+    border: 3px dashed #0f766e;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+    background: #ffffff;
+}
+
+.active img {
+    width: 108px;
+    height: 108px;
+    cursor: grab;
+}
+
+/* pole 5 na 5 */
+.board {
+    display: grid;
+    grid-template-columns: repeat(5, 96px);
+    gap: 5px;
+    border: 3px solid #0f766e;
+    border-radius: 8px;
+    padding: 10px;
+    background: #ffffff;
+    width: max-content;
+}
+
+.square {
+    width: 96px;
+    height: 96px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+}
+
+.square img {
+    width: 86px;
+    height: 86px;
+    pointer-events: none; /* shchob ne zavazhala peretiaguvanniu */
+}
+
+.square.aim {
+    border-color: #0f766e;
+    background: #d1faf3;
+}
+
+.square.hit {
+    outline: 3px solid #0f766e;
+    outline-offset: -3px;
+    background: #d1faf3;
+}

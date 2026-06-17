@@ -1,0 +1,133 @@
+body {
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    background: #f4f7f6;
+    color: #1f2933;
+    line-height: 1.55;
+    margin: 0;
+}
+
+h1, h2 {
+    color: #0f766e;
+}
+
+/* головна сторінка по центру */
+.home {
+    max-width: 560px;
+    margin: 0 auto;
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+/* кнопки та посилання */
+.action {
+    display: inline-block;
+    padding: 8px 18px;
+    background: #0f766e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.action:hover {
+    background: #115e59;
+}
+
+.action-lg {
+    font-size: 18px;
+    padding: 12px 30px;
+    margin-top: 14px;
+}
+
+/* сторінка гри */
+.board-page {
+    max-width: 640px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+.panel {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 20px;
+}
+
+.clock {
+    font-weight: 700;
+    color: #0f766e;
+}
+
+/* поле 5 на 5 у вигляді карток */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 70px);
+    gap: 10px;
+    padding: 14px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    width: max-content;
+    margin-bottom: 20px;
+}
+
+.tile {
+    width: 70px;
+    height: 70px;
+    background: #f4f7f6;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.tile:hover {
+    border-color: #0f766e;
+}
+
+/* підсвітка вже натиснутого правильного числа */
+.tile.hit {
+    background: #0f766e;
+    border-color: #0f766e;
+    color: #fff !important;
+    cursor: default;
+}
+
+/* таблиця статистики */
+.scores {
+    border-collapse: collapse;
+    margin-top: 10px;
+    min-width: 320px;
+}
+
+.scores th,
+.scores td {
+    border: 1px solid #cbd5e1;
+    padding: 7px 14px;
+    text-align: center;
+}
+
+.scores th {
+    background: #d1faf3;
+    color: #0f766e;
+}
+
+/* найкращий за часом рядок */
+.scores tr.top {
+    background: #d1faf3;
+    font-weight: 700;
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна 4 — функції та масиви</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота №4</h1>
+    <p class="lead">Функції та масиви в JavaScript</p>
+
+    <section class="exercise">
+        <h2>1. leftoverSeconds(total)</h2>
+        <p>Залишок секунд після цілих хвилин (total % 60).</p>
+        <button onclick="task1()">Виконати</button>
+        <pre id="res1"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>2. polygonPerimeter(side, count)</h2>
+        <p>Периметр правильного багатокутника (P = n·a).</p>
+        <button onclick="task2()">Виконати</button>
+        <pre id="res2"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>3. buildFizzBuzz(n)</h2>
+        <p>Числа 1..n: кратні 3 — fizz, кратні 5 — buzz, кратні 15 — fizzbuzz.</p>
+        <button onclick="task3()">Виконати (n=20)</button>
+        <pre id="res3"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>4. averageOfThree(a, b, c)</h2>
+        <p>Середнє арифметичне трьох чисел.</p>
+        <button onclick="task4()">Виконати</button>
+        <pre id="res4"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>5. Подільність n на x і y</h2>
+        <p>Перевірка трьома способами: if, тернарний оператор, прямий вираз.</p>
+        <button onclick="task5()">Виконати (n=24, x=2, y=3)</button>
+        <pre id="res5"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>6. Статистика масиву</h2>
+        <p>Масив з N випадкових чисел: max, min, сума, середнє, непарні.</p>
+        <button onclick="task6()">Згенерувати (N=10)</button>
+        <pre id="res6"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>7. Матриця 5×5</h2>
+        <p>По головній діагоналі: від'ємні → 0, додатні → 1.</p>
+        <button onclick="task7()">Згенерувати</button>
+        <pre id="res7"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>8. Арифметичні операції</h2>
+        <p>Введіть два числа і виберіть дію.</p>
+        <input type="number" id="valA" value="12">
+        <input type="number" id="valB" value="4">
+        <div class="buttons">
+            <button onclick="task8('+')">Додати</button>
+            <button onclick="task8('-')">Відняти</button>
+            <button onclick="task8('*')">Помножити</button>
+            <button onclick="task8('/')">Поділити</button>
+        </div>
+        <pre id="res8"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>9. Аналіз числа</h2>
+        <p>Знак, простота, дільники з набору 2/5/3/6/9.</p>
+        <input type="number" id="val9" value="18">
+        <button onclick="task9()">Виконати</button>
+        <pre id="res9"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>10. Перевернути + квадрати</h2>
+        <p>Числа підносяться до квадрату, рядки лишаються без змін.</p>
+        <button onclick="task10()">Виконати</button>
+        <pre id="res10"></pre>
+    </section>
+
+    <section class="exercise">
+        <h2>11. Видалення дублікатів</h2>
+        <p>[3, 1, 1, 5, 9, 5, 2, 8, 2, 4, 6] → ...</p>
+        <button onclick="task11()">Виконати</button>
+        <pre id="res11"></pre>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

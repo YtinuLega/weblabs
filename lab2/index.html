@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна 2 — події та DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота №2</h1>
+    <p class="lead">Події та об'єктна модель документа</p>
+
+    <section class="exercise">
+        <h2>Завдання 1.1</h2>
+        <p>Клік по картинці друкує її <code>width</code> у консолі.</p>
+        <div class="gallery">
+            <img src="pic1.svg" width="300" height="300" alt="A">
+            <img src="pic2.svg" width="300" height="300" alt="B">
+            <img src="pic3.svg" width="300" height="300" alt="C">
+        </div>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 1.2</h2>
+        <p>При наведенні на посилання його <code>href</code> копіюється у <code>title</code> (видно в підказці браузера).</p>
+        <ul class="refs">
+            <li><a href="https://wikipedia.org">Вікіпедія</a></li>
+            <li><a href="https://stackoverflow.com">Stack Overflow</a></li>
+            <li><a href="https://nure.ua">ХНУРЕ</a></li>
+        </ul>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 1.3</h2>
+        <p>Клік по полю показує його значення в абзаці нижче.</p>
+        <div class="field-set">
+            <input type="text" value="яблуко">
+            <input type="text" value="груша">
+            <input type="text" value="слива">
+        </div>
+        <p id="output"></p>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 1.4</h2>
+        <p>Перший клік по полю пише значення в консоль, кожен наступний — у вікно alert.</p>
+        <div class="field-pack">
+            <input type="text" value="north">
+            <input type="text" value="east">
+            <input type="text" value="south">
+        </div>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 1.5</h2>
+        <p>Клік по параграфу замінює слово-число його квадратом.</p>
+        <div class="digits">
+            <p>чотири</p>
+            <p>шість</p>
+            <p>дев'ять</p>
+        </div>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 2</h2>
+        <p>Клік по плитці перемикає колір: червоний / зелений.</p>
+        <div class="tiles">
+            <div class="tile"></div>
+            <div class="tile"></div>
+            <div class="tile"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+body {
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+    color: #1f2933;
+    line-height: 1.55;
+    background: #f4f7f6;
+}
+
+h1 {
+    color: #0f766e;
+    margin: 0 0 2px;
+    font-size: 28px;
+}
+
+.lead {
+    color: #6b7280;
+    margin: 0 0 24px;
+    font-style: italic;
+}
+
+.exercise {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #0f766e;
+    border-radius: 0 6px 6px 0;
+    padding: 14px 20px;
+    margin-bottom: 14px;
+}
+
+.exercise h2 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: #0f766e;
+}
+
+button {
+    padding: 8px 18px;
+    background: #0f766e;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    letter-spacing: .3px;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+pre {
+    background: #eef6f5;
+    border-left: 3px solid #99d8ce;
+    padding: 10px 12px;
+    border-radius: 0 4px 4px 0;
+    white-space: pre-wrap;
+    margin-top: 10px;
+}
+
+pre:empty {
+    display: none;
+}
+
+code {
+    background: #e6efee;
+    padding: 1px 5px;
+    border-radius: 3px;
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+    <rect width="300" height="300" fill="#e6efee"/>
+    <polygon points="150,30 280,120 230,270 70,270 20,120" fill="#115e59"/>
+    <text x="150" y="185" font-size="52" fill="#e6efee" text-anchor="middle" font-family="Trebuchet MS">C</text>
+</svg>

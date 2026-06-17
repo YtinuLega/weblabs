@@ -1,0 +1,12 @@
+{
+  "name": "lab9-pair-match-game",
+  "version": "1.0.0",
+  "description": "Гра підбери пару на jQuery UI з сервером Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

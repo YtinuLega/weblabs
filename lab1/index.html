@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна 1 — умовні конструкції та цикли</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Лабораторна робота №1</h1>
+    <p class="lead">Умовні конструкції та цикли</p>
+
+    <section class="exercise">
+        <h2>Завдання 1</h2>
+        <p>Знайти та вивести всі прості числа в діапазоні від 0 до 100, використавши цикл <code>while</code>.</p>
+        <pre id="box1"></pre>
+        <button onclick="showPrimes()">Виконати</button>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 2</h2>
+        <p>Цикл <code>do…while</code>: вивести числа 0–10 та підписати кожне як парне чи непарне.</p>
+        <pre id="box2"></pre>
+        <button onclick="evenOdd()">Виконати</button>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 3</h2>
+        <p>Стартове значення 10000. Ділимо на 2, доки воно не стане меншим за 50. Підрахувати кількість кроків (виводимо також у консоль).</p>
+        <pre id="box3"></pre>
+        <button onclick="halveDown()">Виконати</button>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 4</h2>
+        <p>За введеним номером місяця (1–12) визначити його назву та пору року.</p>
+        <button onclick="seasonInfo()">Виконати</button>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 5</h2>
+        <p>Перевести введену температуру з градусів Цельсія у градуси Фаренгейта.</p>
+        <button onclick="cToF()">Виконати</button>
+    </section>
+
+    <section class="exercise">
+        <h2>Завдання 6</h2>
+        <p>За числом від 1 до 7 вивести назву відповідного дня тижня.</p>
+        <p id="box6"></p>
+        <button onclick="dayByNumber()">Виконати</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

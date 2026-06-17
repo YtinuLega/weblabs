@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Числовий пошук — поле</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="board-page">
+        <header class="panel">
+            <span id="clock" class="clock">Залишилось: 60</span>
+            <span class="goal">Шукаємо: <b id="goal">1</b></span>
+            <a class="action" href="index.html">На головну</a>
+        </header>
+
+        <div id="grid" class="grid"></div>
+
+        <button id="resetBtn" class="action">Почати з початку</button>
+
+        <h2>Статистика спроб</h2>
+        <table id="scoreTable" class="scores">
+            <thead>
+                <tr><th>№</th><th>Час, с</th><th>Підсумок</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "lab5-square-fetch",
+  "version": "1.0.0",
+  "description": "Веб-додаток для піднесення числа до квадрату через fetch AJAX",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

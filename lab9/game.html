@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра — ігрове поле</title>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="play">
+        <div class="panel">
+            <label>Розділ:
+                <select id="section">
+                    <option value="animals">Тварини</option>
+                    <option value="insects">Комахи</option>
+                    <option value="fish">Риби</option>
+                </select>
+            </label>
+            <span>Знайдено: <b id="counter">0</b> з 25</span>
+            <a class="btn" href="index.html">На головну</a>
+        </div>
+
+        <div class="stage">
+            <div class="picker">
+                <h3>Поточна картинка</h3>
+                <div id="active" class="active"></div>
+                <button id="reset" class="btn">Почати з початку</button>
+            </div>
+
+            <div id="board" class="board"></div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
